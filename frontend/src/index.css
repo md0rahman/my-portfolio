@@ -1,0 +1,47 @@
+/* index.css - global styles and variables */
+:root {
+  --card-radius: 12px;
+  --card-pad: 12px;
+  --container-max: 1220px;
+  --feature-offset: 20px;
+  --feature-width: 260px;
+}
+
+/* Base */
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; }
+
+/* Container & cards */
+.container { max-width: var(--container-max); margin: 0 auto; padding: 20px; }
+.card { background: var(--card); border-radius: var(--card-radius); padding: var(--card-pad); box-shadow: 0 8px 30px rgba(2,6,23,0.06); }
+
+/* Buttons */
+.btn { display:inline-block; padding:10px 14px; border-radius:8px; background:var(--accent); color:#fff; text-decoration:none; border:none; cursor:pointer; font-weight:600; }
+.btn.ghost, .btn.ghost:visited { background:transparent; color:var(--accent); border:1px solid rgba(37,99,235,0.12); }
+
+/* Typography */
+h1{ font-size:28px; margin:0 0 8px 0; } h2{ font-size:20px; margin:0 0 8px 0; } h3{ font-size:16px; margin:0; }
+
+/* Focus */
+a:focus, button:focus, input:focus, textarea:focus { outline:3px solid rgba(37,99,235,0.15); outline-offset:2px; border-radius:6px; }
+
+/* Responsive helpers */
+.desktop-only{ display:none; } .mobile-only{ display:inline-block; }
+@media (min-width:768px){ .desktop-only{ display:flex !important; gap:8px; align-items:center; } .mobile-only{ display:none !important; } }
+
+/* Project card hover */
+.project-card { transition: transform .16s ease, box-shadow .16s ease; }
+.project-card:hover { transform: translateY(-6px); box-shadow: 0 18px 40px rgba(2,6,23,0.08); }
+
+/* small responsive typography tweak */
+@media (min-width:768px){ h1 { font-size:36px; } }
+
+/* Minor utilities */
+footer{ opacity:.95; text-align:center; padding:24px 12px; }
+.skip-link{ position:absolute; left:-9999px; top:auto; width:1px; height:1px; overflow:hidden; }
+.skip-link:focus{ left:10px; top:10px; width:auto; height:auto; padding:8px 12px; background:var(--card); border-radius:6px; box-shadow:0 6px 18px rgba(2,6,23,0.12); }
+
+/* reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .project-card, .blob, .headline, .project-thumb, .project-hover { transition: none !important; animation: none !important; transform: none !important; }
+}

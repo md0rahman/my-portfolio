@@ -1,0 +1,32 @@
+[
+
+    {
+    "_id": "proj-3",
+    "title": "Major Project — Wanderlust",
+    "description": "A full-stack travel booking platform built as a major project, with user auth, listings, and booking system.",
+    "tech": ["Node.js","Express","MongoDB","React"],
+    "year": 2025,
+    "link": "https://majorproject-wanderlust-ohgv.onrender.com/",
+    "repo": "https://github.com/md0rahman/majorproject"
+  },
+
+  {
+    "_id": "proj-1",
+    "title": "Todo App — Premium UI",
+    "description": "Mobile-first React + Vite Todo app with clean UI and local persistence.",
+    "tech": ["React","Vite","CSS"],
+    "year": 2025,
+    "link": "",
+    "repo": "https://github.com/yourusername/todo"
+  },
+  {
+    "_id": "proj-2",
+    "title": "Portfolio Website",
+    "description": "This portfolio (React + Vite) with contact form and deploy scripts.",
+    "tech": ["React","Node","Vercel"],
+    "year": 2025,
+    "link": "",
+    "repo": "https://github.com/yourusername/portfolio"
+  }
+
+]
